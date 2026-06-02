@@ -1,0 +1,33 @@
+{
+  "name": "claude-rules-sync",
+  "version": "0.1.0",
+  "description": "Sync your ~/.claude/rules/ across machines via a Git repo. Versioned personal rule library for Claude Code.",
+  "type": "module",
+  "bin": {
+    "claude-rules-sync": "./bin/cli.mjs",
+    "crs": "./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "rules",
+    "sync",
+    "dotfiles",
+    "cli"
+  ],
+  "author": "andreimanishi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andreimanishi/claude-rules-sync"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ]
+}
